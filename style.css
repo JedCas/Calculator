@@ -1,0 +1,46 @@
+body {
+    height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.calc {
+    background-color: dimgrey;
+    width: 10em;
+    height: 14em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5em;
+}
+
+.display {
+    background-color: darkgrey;
+    width: 80%;
+    height: 20%;
+}
+button {
+    width: 25%;
+    height: 25%;
+}
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 90%;
+}
+.row {
+    height: 25%;
+}
+#zero {
+    width: 50%;
+}
+#clear {
+    width: 75%;
+}
+#divide {
+    width: 25%
+}
