@@ -60,13 +60,19 @@ decimalButton.addEventListener("click", () => {
 function calculate() {
     const num2 = Number(display.textContent);
     const result = operate(operator, num1, num2);
-    display.textContent = String(Math.round(result * 1000) / 1000);
-
+    if (result === null){
+        display.textContent = "HEY! No dividing through zero."
+    }else {
+        display.textContent = String(Math.round(result * 1000) / 1000);
+    }
 }
 
 function operate(operator, a, b){
     switch (operator) {
         case '/':
+            if (b===0){
+                return null;
+            }
             return divide(a,b);
         case '*':
             return multiply(a,b);

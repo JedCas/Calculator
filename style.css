@@ -1,14 +1,25 @@
 body {
-    height: 75vh;
+    user-select: none;
+    background-image : linear-gradient(140deg, #FFE1A8, #C1C497, #BABD89);
+    height: 100vh;
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
+    gap: 2vh;
 }
-
+.title {
+    font-size: 5vh;
+    font-family: "Roboto Light",sans-serif;
+    font-weight: bold;
+    color: #b06d79;
+}
 .calc {
-    background-color: dimgrey;
-    width: 10em;
-    height: 14em;
+    background-color: #472D30;
+    border-radius: 30px;
+    padding: 0.5vh;
+    width: 35vh;
+    height: 50vh;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -16,31 +27,47 @@ body {
     gap: 0.5em;
 }
 .displayBox {
-    background-color: darkgrey;
+    background-color: #644043;
     width: 80%;
     height: 20%;
     display: flex;
     justify-content: flex-end;
     align-content: center;
+    border-radius: 15px;
+    transform: translateY(-4vh);
 }
 #display {
     color: ghostwhite;
     font-family: "Roboto Light",sans-serif;
-    font-size: 2.5rem;
+    font-size: 7.5rem;
+    overflow: hidden;
 }
 button {
     width: 25%;
     height: 25%;
+    border: none;
+    border-radius: 50px;
 }
 .buttons {
     display: flex;
     justify-content: center;
     align-items: center;
     flex-wrap: wrap;
-    width: 90%;
+    width: 80%;
+    height:45%;
 }
-.row {
-    height: 25%;
+#clear,
+.equals,
+.operator,
+.delete {
+    background-color: #E06552;
+}
+#clear:hover,
+.equals:hover,
+.operator:hover,
+.delete:hover{
+    background-color: #BF3722;
+    transform: scale(0.97,0.97);
 }
 #zero {
     width: 50%;
@@ -48,6 +75,12 @@ button {
 #clear {
     width: 50%;
 }
-#divide {
-    width: 25%
+.digit,
+.decimal{
+    background-color: #924F5B;
+}
+.digit:hover,
+.decimal:hover{
+    background-color: #77404A;
+    transform: scale(0.97,0.97);
 }
