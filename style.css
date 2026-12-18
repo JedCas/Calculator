@@ -15,12 +15,18 @@ body {
     justify-content: center;
     gap: 0.5em;
 }
-
-.display {
+.displayBox {
     background-color: darkgrey;
-    color: ghostwhite;
     width: 80%;
     height: 20%;
+    display: flex;
+    justify-content: flex-end;
+    align-content: center;
+}
+#display {
+    color: ghostwhite;
+    font-family: "Roboto Light",sans-serif;
+    font-size: 2.5rem;
 }
 button {
     width: 25%;
@@ -40,7 +46,7 @@ button {
     width: 50%;
 }
 #clear {
-    width: 75%;
+    width: 50%;
 }
 #divide {
     width: 25%
